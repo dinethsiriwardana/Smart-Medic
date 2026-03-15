@@ -7,18 +7,18 @@ Smart Medicare is a Flutter-based healthcare monitoring application that integra
 
 ## Features
 
-- **Real-time Health Monitoring:** 
+- **Real-time Health Monitoring:-** 
   - Heart rate (BPM)
   - Body temperature
   - SPO2 levels
   - Health stage display
-- **User Input:**
+- **User Input:-**
   - Collects user details like birth year and gender to calculate age and store health data.
-- **Firebase Integration:**
+- **Firebase Integration:-**
   - Sends and retrieves health data using Firebase Realtime Database.
-- **Lottie Animations:**
+- **Lottie Animations:-**
   - Engaging animations for a better user experience.
-- **Responsive Design:**
+- **Responsive Design:-**
   - Optimized for various device sizes using `responsive_sizer`.
 
 ## Dependencies
