@@ -42,11 +42,11 @@ The application uses the following Flutter dependencies:-
    ```bash
    git clone https://github.com/dinethsiriwardana/Smart-Medic.git
    ```
-2. Install dependencies:
+2. Install dependencies:-
    ```bash
    flutter pub get
    ```
-3. Run the app:
+3. Run the app:-
    ```bash
    flutter run
    ```
