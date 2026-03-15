@@ -23,7 +23,7 @@ Smart Medicare is a Flutter-based healthcare monitoring application that integra
 
 ## Dependencies
 
-The application uses the following Flutter dependencies:
+The application uses the following Flutter dependencies:-
 - `firebase_database`
 - `google_fonts`
 - `lottie`
@@ -38,7 +38,7 @@ The application uses the following Flutter dependencies:
 3. Place the `google-services.json` file in the `android/app` directory of your Flutter project.
 
 ### Installation
-1. Clone the repository:
+1. Clone the repository:-
    ```bash
    git clone https://github.com/dinethsiriwardana/Smart-Medic.git
    ```
